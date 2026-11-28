@@ -1,0 +1,6 @@
+{
+  "name": "Kuru Thermal — Nordic Sauna & Spa Sanctuary",
+  "description": "Architectural Nordic bathhouse, wood-fired sauna rituals, glacial cold plunge contrast circuits, and private botanical spa bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
