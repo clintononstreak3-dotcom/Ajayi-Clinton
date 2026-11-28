@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { SUITE_IMAGE, TESTIMONIALS } from '../data/spaData';
+import { SUITE_IMAGE } from '../data/spaData';
 import { ResilientImage } from './ResilientImage';
 
 interface PrivateSuitesSectionProps {
@@ -87,42 +87,6 @@ export function PrivateSuitesSection({
                 Inquire for 5–12 Guests
               </button>
             </div>
-          </div>
-        </div>
-
-        {/* Attributable Guest Reflections */}
-        <div id="reviews" className="mt-20 pt-16 border-t border-stone-200">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-            <div>
-              <p className="text-xs tracking-[0.14em] uppercase text-[#5A5F5B] font-medium mb-2">
-                04. Guest Reflections
-              </p>
-              <h3 className="font-editorial text-3xl sm:text-4xl text-[#1A1D1B]">
-                Sensory stillness, in their own words.
-              </h3>
-            </div>
-            <span className="text-xs text-[#5A5F5B]">
-              Verified bathhouse guests · 2026
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {TESTIMONIALS.map((item) => (
-              <blockquote
-                key={item.id}
-                className="bg-white border border-stone-200/90 p-7 flex flex-col justify-between"
-              >
-                <p className="font-editorial text-xl sm:text-[22px] leading-snug text-[#1A1D1B]">
-                  “{item.quote}”
-                </p>
-                <footer className="mt-6 pt-5 border-t border-stone-100 text-xs">
-                  <div className="font-semibold text-[#1A1D1B]">{item.author}</div>
-                  <div className="text-[#5A5F5B] mt-0.5">
-                    {item.role} · {item.ritual}
-                  </div>
-                </footer>
-              </blockquote>
-            ))}
           </div>
         </div>
       </div>

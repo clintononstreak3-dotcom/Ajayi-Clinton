@@ -44,6 +44,8 @@ export interface Testimonial {
   author: string;
   role: string;
   ritual: string;
+  ritualId: string;
+  visitDate: string;
 }
 
 export const HERO_IMAGE = '/src/assets/images/hero_nordic_sauna_1795838800446.jpg';
@@ -229,6 +231,8 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'Henrik Lindqvist',
     role: 'Principal Architect, Studio Nord',
     ritual: 'Glacial Basalt Contrast Circuit',
+    ritualId: 'glacial-contrast-circuit',
+    visitDate: 'Nov 2026',
   },
   {
     id: 't2',
@@ -237,6 +241,8 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'Claire Beaumont',
     role: 'Endurance Performance Coach',
     ritual: 'Private Cedar Sanctuary',
+    ritualId: 'private-cedar-sanctuary',
+    visitDate: 'Nov 2026',
   },
   {
     id: 't3',
@@ -245,6 +251,38 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'Maren Solberg',
     role: 'Soloist Cellist, Bergen Philharmonic',
     ritual: 'Nordic Basalt & Fascia Bodywork',
+    ritualId: 'basalt-deep-bodywork',
+    visitDate: 'Oct 2026',
+  },
+  {
+    id: 't4',
+    quote:
+      'The evening Aufguss master swept wild birch steam across the room with surgical calm. Twelve guests in complete silence—easily the finest sauna ritual outside Helsinki.',
+    author: 'Mikko Vesterinen',
+    role: 'Industrial Designer, Tampere',
+    ritual: 'Wood-Fired Aufguss Ritual',
+    ritualId: 'aufguss-wood-sauna',
+    visitDate: 'Oct 2026',
+  },
+  {
+    id: 't5',
+    quote:
+      'Steeping in the carved granite tub surrounded by fresh eucalyptus and hinoki while rain fell outside the timber courtyard felt like stepping out of time.',
+    author: 'Sora Takahashi',
+    role: 'Ceramicist & Gallery Director',
+    ritual: 'Carved Stone Botanical Soak',
+    ritualId: 'hinoki-botanical-soak',
+    visitDate: 'Oct 2026',
+  },
+  {
+    id: 't6',
+    quote:
+      'Guided breathwork inside gentle 78°C cedar heat made my first 90-second cold immersion feel effortless rather than punishing.',
+    author: 'Daniel Okafor',
+    role: 'Sports Medicine Physician',
+    ritual: 'Twilight Sound & Breath Session',
+    ritualId: 'twilight-sound-sauna',
+    visitDate: 'Sep 2026',
   },
 ];
 

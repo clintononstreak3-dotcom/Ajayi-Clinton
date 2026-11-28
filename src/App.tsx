@@ -6,6 +6,7 @@ import { ServicesSection } from './components/ServicesSection';
 import { ThermalCycleSection } from './components/ThermalCycleSection';
 import { PrivateSuitesSection } from './components/PrivateSuitesSection';
 import { ContactSection } from './components/ContactSection';
+import { TestimonialsSection } from './components/TestimonialsSection';
 import { Footer } from './components/Footer';
 import { BookingDrawer } from './components/BookingDrawer';
 import type { BookingPrefill } from './components/BookingForm';
@@ -86,6 +87,15 @@ export default function App() {
         />
 
         <ContactSection prefill={prefill} onUpdatePrefill={updatePrefill} />
+
+        <TestimonialsSection
+          onBookRitual={(ritualId) =>
+            openBookingWith({
+              serviceId: ritualId,
+              mode: 'booking',
+            })
+          }
+        />
       </main>
 
       <Footer

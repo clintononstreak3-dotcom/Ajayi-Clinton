@@ -21,7 +21,7 @@ export function ContactSection({
           <div className="lg:col-span-5 space-y-8">
             <div>
               <p className="text-xs tracking-[0.14em] uppercase text-[#5A5F5B] font-medium mb-3">
-                05. Reservations &amp; Concierge
+                04. Reservations &amp; Concierge
               </p>
               <h2 className="font-editorial text-3xl sm:text-4xl md:text-5xl leading-[1.1] tracking-tight text-balance">
                 Reserve your window or speak with our hosts.
